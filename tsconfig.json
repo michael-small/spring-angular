@@ -17,7 +17,21 @@
   "angularCompilerOptions": {
     "enableI18nLegacyMessageIdFormat": false,
     "strictInjectionParameters": true,
-    "strictInputAccessModifiers": true
+    "strictInputAccessModifiers": true,
+    "extendedDiagnostics": {
+      "checks": {
+        "invalidBananaInBox": "error",
+        "nullishCoalescingNotNullable": "error",
+        "textAttributeNotBinding": "error",
+        "suffixNotSupported": "error",
+        "optionalChainNotNullable": "error",
+        "interpolatedSignalNotInvoked": "error",
+        "uninvokedFunctionInEventBinding": "error",
+        "uninvokedTrackFunction": "error",
+        "uninvokedFunctionInTextInterpolation": "error"
+      },
+      "defaultCategory": "error"
+    }
   },
   "files": [],
   "references": [
